@@ -1,3 +1,4 @@
+
 ## OrangeHRM – Playwright Test Automation Framework
 
 [![Playwright](https://img.shields.io/badge/tested%20with-Playwright-45ba4b)](https://playwright.dev)
@@ -515,3 +516,6 @@ See **[CHANGELOG.md](CHANGELOG.md)** for detailed release notes and version hist
   
 ---
 
+=======
+# playwright-test-automation-framework
+Hybrid Test Automation Framework : Built with Playwright, TypeScript, Test Runner, Allure Reports &amp; Page Object Model (POM)
